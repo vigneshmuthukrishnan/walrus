@@ -1,0 +1,188 @@
+Prompt 
+------------------------
+Build a **modern, premium, fully responsive corporate website** for **Walrus Readymades** using **React.js (Vite)** and **Tailwind CSS**.
+
+Read all content from **`Walrus Readymades.txt`** and use it as the single source of truth. Do not invent company information.
+
+### Pages
+
+* Home
+* About Company
+* What We Do
+* Products / Services
+* Brochure
+* Contact
+
+### Header
+
+* Logo
+* Navigation menu
+* Sticky header
+* Mobile hamburger menu
+* Contact button
+
+### Home
+
+* Hero section
+* Company introduction
+* What We Do
+* Products / Services preview
+* Why Choose Us
+* Brochure CTA
+* Contact CTA
+
+### About
+
+* Company profile
+* Mission
+* Vision
+* Values
+
+### What We Do
+
+Display the company's activities in attractive cards with icons.
+
+### Products / Services
+
+Create responsive product/service cards using the content from the text file.
+
+### Brochure
+
+Show a brochure section with View and Download buttons. If no brochure exists, show a friendly placeholder.
+
+### Contact
+
+Display:
+
+* Address
+* Phone
+* Email
+* Social Media Links
+* Contact form (frontend only)
+* Google Map placeholder
+
+### Footer
+
+* Logo
+* Quick Links
+* Products/Services
+* Contact Information
+* Social Media Links
+* Copyright
+
+### Design
+
+* Premium, clean, modern UI
+* Fashion/readymade business style
+* Large hero section
+* Elegant cards
+* Smooth animations
+* React Icons
+* Fully responsive
+* Reusable components
+* React Router
+* SEO-friendly page titles
+
+Organize the project with reusable components and keep all extracted company data in a separate `companyData.js` file. Ensure the project is production-ready with no build errors.
+
+
+Walrus Readymades - Content 
+-------------------------------
+
+About Us
+
+Walrus Readymades is a leading wholesale and retail garment destination based in Tirupur, India’s renowned knitwear capital. We are committed to delivering high-quality apparel that combines style, comfort, durability, and affordability.
+
+Our mission is to make fashionable clothing accessible to everyone by offering a diverse collection for men, women, boys, girls, and children. With an unwavering focus on customer satisfaction, we strive to provide products that meet the highest standards of quality while remaining competitively priced.
+
+Our Products
+
+Walrus Readymades offers a comprehensive range of garments, including:
+
+* Round Neck T-Shirts
+* Polo (Collar) T-Shirts
+* Casual and Formal Shirts
+* Jeans
+* Cargo Pants
+* Track Pants
+* Shorts
+* Kurtis
+* Nightwear
+* Leggings
+* Palazzo Pants
+* Ethnic Wear
+* Kids’ Wear
+* Sportswear
+* Customized Apparel
+* Seasonal Fashion Collections
+
+Our products are available in a wide variety of colours, sizes, and fabric options to suit customers of every age and preference.
+
+Wholesale & Retail
+
+We proudly serve both retail customers and bulk buyers. Whether you are purchasing for your family, running a retail outlet, supplying uniforms, or organizing a large event, Walrus Readymades has the inventory and expertise to meet your needs.
+
+Custom Manufacturing
+
+We specialize in customized garments for:
+
+* Schools and Colleges
+* Corporate Organizations
+* Sports Teams
+* Marathons
+* Promotional Events
+* Associations and Clubs
+* Retail Brands
+
+Our customization services include logo printing, screen printing, sublimation printing, vinyl printing, digital printing, embroidery, and personalized branding.
+
+Quality Commitment
+
+Quality is the foundation of everything we do. Every garment is carefully selected and inspected to ensure excellent fabric quality, comfortable fitting, superior stitching, and long-lasting performance.
+
+Why Choose Walrus Readymades?
+
+* Extensive collection for the entire family
+* Large ready-stock inventory
+* Competitive wholesale and retail pricing
+* Reliable product quality
+* Wide range of colours and sizes
+* Customized garment solutions
+* Professional customer service
+* Fast order processing
+* Trusted supplier for businesses and institutions
+
+Our Vision
+
+To become one of India’s most trusted and respected apparel brands by consistently delivering value, innovation, quality, and exceptional customer service.
+
+Our Mission
+
+* To provide fashionable, affordable, and durable garments.
+* To build long-term relationships based on trust and integrity.
+* To support retailers, institutions, and businesses with dependable apparel solutions.
+* To continuously innovate and expand our product range to meet changing customer needs.
+
+Our Values
+
+* Quality
+* Integrity
+* Customer Satisfaction
+* Innovation
+* Reliability
+* Excellence
+* Teamwork
+
+Serving Every Customer
+
+From individual shoppers to retailers, distributors, schools, companies, sports clubs, and event organizers, Walrus Readymades is proud to be a trusted apparel partner.
+
+We believe that every customer deserves outstanding products, fair pricing, and exceptional service.
+
+Our Promise
+
+At Walrus Readymades, we don’t just sell garments—we build lasting relationships through quality, trust, and value.
+
+Walrus Readymades
+
+Enhance Your Life with Fashion.
