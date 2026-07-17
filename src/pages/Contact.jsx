@@ -22,7 +22,7 @@ function ContactRow({ icon: Icon, label, value, href, fallback }) {
               {value}
             </a>
           ) : (
-            <p className="mt-2 font-bold text-walrus-ink">{value}</p>
+            <div className="mt-2 font-bold text-walrus-ink">{value}</div>
           )
         ) : (
           <p className="mt-2 text-sm font-semibold text-walrus-charcoal/55">{fallback}</p>
@@ -52,7 +52,19 @@ export default function Contact() {
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
           <div className="space-y-4">
             <SectionHeading eyebrow="Contact Information" title="Location and enquiry details." />
-            <ContactRow icon={HiLocationMarker} label="Address" value={company.address} />
+            <ContactRow
+              icon={HiLocationMarker}
+              label="Address"
+              value={
+                <span className="block leading-7">
+                  {company.addressLines.map((line) => (
+                    <span className="block" key={line}>
+                      {line}
+                    </span>
+                  ))}
+                </span>
+              }
+            />
             <ContactRow
               icon={HiPhone}
               label="Phone"
@@ -70,7 +82,21 @@ export default function Contact() {
             <ContactRow
               icon={HiShare}
               label="Social Media"
-              value=""
+              value={
+                <span className="flex flex-wrap gap-3">
+                  {company.socialLinks.map((social) => (
+                    <a
+                      key={social.label}
+                      className="rounded-full bg-red-50 px-4 py-2 text-sm text-walrus-red transition hover:bg-walrus-red hover:text-white"
+                      href={social.url}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      {social.label}
+                    </a>
+                  ))}
+                </span>
+              }
               fallback="Social media links were not provided in the company content."
             />
           </div>

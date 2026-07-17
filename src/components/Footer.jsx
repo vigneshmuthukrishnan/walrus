@@ -22,7 +22,7 @@ export default function Footer() {
           <h2 className="text-sm font-extrabold uppercase tracking-[0.18em] text-white/80">Quick Links</h2>
           <ul className="mt-5 space-y-3">
             {navLinks.map((link) => (
-              <li key={link.href}>
+              <li key={link.label}>
                 <Link className="text-sm text-white/62 transition hover:text-white" to={link.href}>
                   {link.label}
                 </Link>
@@ -49,7 +49,13 @@ export default function Footer() {
           <ul className="mt-5 space-y-4 text-sm text-white/62">
             <li className="flex gap-3">
               <HiLocationMarker className="mt-0.5 h-5 w-5 shrink-0 text-walrus-red" />
-              <span>{company.address}</span>
+              <span>
+                {company.addressLines.map((line) => (
+                  <span className="block" key={line}>
+                    {line}
+                  </span>
+                ))}
+              </span>
             </li>
             <li className="flex gap-3">
               <HiPhone className="mt-0.5 h-5 w-5 shrink-0 text-walrus-red" />
@@ -60,8 +66,18 @@ export default function Footer() {
               {company.email ? <a href={`mailto:${company.email}`}>{company.email}</a> : <Missing>Email not provided</Missing>}
             </li>
           </ul>
-          <div className="mt-5 text-sm text-white/45">
-            {company.socialLinks.length ? 'Social links available' : 'Social media links not provided'}
+          <div className="mt-5 flex flex-wrap gap-3 text-sm">
+            {company.socialLinks.map((social) => (
+              <a
+                key={social.label}
+                className="text-white/62 transition hover:text-white"
+                href={social.url}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {social.label}
+              </a>
+            ))}
           </div>
         </div>
       </div>

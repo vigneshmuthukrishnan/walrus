@@ -3,10 +3,39 @@ export const company = {
   tagline: 'Enhance Your Life with Fashion.',
   logoAlt: 'Walrus Readymades logo',
   location: 'Tirupur, India',
-  address: 'Tirupur, India',
-  phone: '',
-  email: '',
-  socialLinks: [],
+  address: 'Walrus Readymades, No 7 Pichampalayam Road, Behind Newbus Stand, Tirupur 641602',
+  addressLines: [
+    'Walrus Readymades',
+    'No 7 Pichampalayam Road',
+    'Behind Newbus Stand',
+    'Tirupur 641602',
+  ],
+  phone: '9159377722',
+  email: 'dranithadavid@gmail.com',
+  socialLinks: [
+    {
+      label: 'Facebook',
+      url: 'https://www.facebook.com/share/1QAcKVz5sp/?mibextid=wwXIfr',
+    },
+    {
+      label: 'Instagram',
+      url: 'https://www.instagram.com/walrus.readymades?utm_source=qr',
+    },
+  ],
+  catalogs: [
+    {
+      title: 'Mens Catalog',
+      file: 'Mens.pdf',
+    },
+    {
+      title: 'Womens Catalog',
+      file: 'Womens.pdf',
+    },
+    {
+      title: 'Kids Catalog',
+      file: 'Kids.pdf',
+    },
+  ],
   brochure: null,
   intro:
     'Walrus Readymades is a leading wholesale and retail garment destination based in Tirupur, India\'s renowned knitwear capital.',
